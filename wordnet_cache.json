@@ -1,0 +1,345 @@
+{
+  "abate": {
+    "antonyms": [],
+    "hypernyms": [
+      "decrease"
+    ],
+    "hyponyms": [],
+    "senses": {
+      "adjective": [],
+      "adverb": [],
+      "noun": [],
+      "verb": [
+        {
+          "definition": "make less active or intense",
+          "example": null
+        },
+        {
+          "definition": "become less in amount or intensity",
+          "example": "The storm abated"
+        }
+      ]
+    },
+    "synonyms": [
+      "slake",
+      "slack_off",
+      "slack",
+      "let_up",
+      "die_away"
+    ]
+  },
+  "addle": {
+    "antonyms": [],
+    "hypernyms": [
+      "spoil",
+      "jumble"
+    ],
+    "hyponyms": [],
+    "senses": {
+      "adjective": [],
+      "adverb": [],
+      "noun": [],
+      "verb": [
+        {
+          "definition": "mix up or confuse",
+          "example": "He muddled the issues"
+        },
+        {
+          "definition": "become rotten",
+          "example": "addled eggs"
+        }
+      ]
+    },
+    "synonyms": [
+      "puddle",
+      "muddle"
+    ]
+  },
+  "adumbrate": {
+    "antonyms": [],
+    "hypernyms": [
+      "hint",
+      "describe"
+    ],
+    "hyponyms": [
+      "block_out"
+    ],
+    "senses": {
+      "adjective": [],
+      "adverb": [],
+      "noun": [],
+      "verb": [
+        {
+          "definition": "describe roughly or briefly or give the main points or summary of",
+          "example": "sketch the outline of the book"
+        },
+        {
+          "definition": "give to understand",
+          "example": "I insinuated that I did not like his wife"
+        }
+      ]
+    },
+    "synonyms": [
+      "intimate",
+      "sketch",
+      "insinuate",
+      "outline"
+    ]
+  },
+  "avaricious": {
+    "antonyms": [],
+    "hypernyms": [],
+    "hyponyms": [],
+    "senses": {
+      "adjective": [
+        {
+          "definition": "immoderately desirous of acquiring e.g. wealth",
+          "example": "they are avaricious and will do anything for money"
+        }
+      ],
+      "adverb": [],
+      "noun": [],
+      "verb": []
+    },
+    "synonyms": [
+      "prehensile",
+      "greedy",
+      "grabby",
+      "grasping",
+      "covetous"
+    ]
+  },
+  "castigate": {
+    "antonyms": [],
+    "hypernyms": [
+      "punish",
+      "call_on_the_carpet"
+    ],
+    "hyponyms": [
+      "flame"
+    ],
+    "senses": {
+      "adjective": [],
+      "adverb": [],
+      "noun": [],
+      "verb": [
+        {
+          "definition": "censure severely",
+          "example": "She chastised him for his insensitive remarks"
+        },
+        {
+          "definition": "inflict severe punishment on",
+          "example": null
+        }
+      ]
+    },
+    "synonyms": [
+      "objurgate",
+      "chasten",
+      "correct",
+      "chastise"
+    ]
+  },
+  "chivvy": {
+    "antonyms": [],
+    "hypernyms": [
+      "annoy"
+    ],
+    "hyponyms": [
+      "haze",
+      "needle",
+      "torment"
+    ],
+    "senses": {
+      "adjective": [],
+      "adverb": [],
+      "noun": [],
+      "verb": [
+        {
+          "definition": "annoy continually or chronically",
+          "example": "He is known to harry his staff when he is overworked"
+        }
+      ]
+    },
+    "synonyms": [
+      "plague",
+      "chevy",
+      "harass",
+      "beset",
+      "molest",
+      "chivy",
+      "harry",
+      "chevvy",
+      "hassle",
+      "provoke"
+    ]
+  },
+  "diatribe": {
+    "antonyms": [],
+    "hypernyms": [
+      "denunciation"
+    ],
+    "hyponyms": [],
+    "senses": {
+      "adjective": [],
+      "adverb": [],
+      "noun": [
+        {
+          "definition": "thunderous verbal attack",
+          "example": null
+        }
+      ],
+      "verb": []
+    },
+    "synonyms": [
+      "fulmination"
+    ]
+  },
+  "equanimity": {
+    "antonyms": [
+      "discomposure"
+    ],
+    "hypernyms": [
+      "disposition"
+    ],
+    "hyponyms": [
+      "aplomb",
+      "repose"
+    ],
+    "senses": {
+      "adjective": [],
+      "adverb": [],
+      "noun": [
+        {
+          "definition": "steadiness of mind under stress",
+          "example": "he accepted their problems with composure and she with equanimity"
+        }
+      ],
+      "verb": []
+    },
+    "synonyms": [
+      "composure",
+      "calm",
+      "calmness"
+    ]
+  },
+  "quip": {
+    "antonyms": [],
+    "hypernyms": [
+      "joke",
+      "remark",
+      "saying"
+    ],
+    "hyponyms": [],
+    "senses": {
+      "adjective": [],
+      "adverb": [],
+      "noun": [
+        {
+          "definition": "a witty saying",
+          "example": null
+        },
+        {
+          "definition": "witty remark",
+          "example": null
+        }
+      ],
+      "verb": [
+        {
+          "definition": "make jokes or quips",
+          "example": "The students were gagging during dinner"
+        }
+      ]
+    },
+    "synonyms": [
+      "gag",
+      "crack",
+      "wisecrack",
+      "epigram",
+      "sally"
+    ]
+  },
+  "temperance": {
+    "antonyms": [],
+    "hypernyms": [
+      "restraint",
+      "abstinence",
+      "combination",
+      "natural_virtue"
+    ],
+    "hyponyms": [
+      "abstemiousness",
+      "sobriety"
+    ],
+    "senses": {
+      "adjective": [],
+      "adverb": [],
+      "noun": [
+        {
+          "definition": "the trait of avoiding excesses",
+          "example": null
+        },
+        {
+          "definition": "abstaining from excess",
+          "example": null
+        },
+        {
+          "definition": "the act of tempering",
+          "example": null
+        }
+      ],
+      "verb": []
+    },
+    "synonyms": [
+      "moderation",
+      "sobriety"
+    ]
+  },
+  "temporize": {
+    "antonyms": [],
+    "hypernyms": [
+      "prolong"
+    ],
+    "hyponyms": [],
+    "senses": {
+      "adjective": [],
+      "adverb": [],
+      "noun": [],
+      "verb": [
+        {
+          "definition": "draw out a discussion or process in order to gain time",
+          "example": "The speaker temporized in order to delay the vote"
+        }
+      ]
+    },
+    "synonyms": [
+      "temporise"
+    ]
+  },
+  "titivate": {
+    "antonyms": [],
+    "hypernyms": [
+      "fancify"
+    ],
+    "hyponyms": [],
+    "senses": {
+      "adjective": [],
+      "adverb": [],
+      "noun": [],
+      "verb": [
+        {
+          "definition": "make neat, smart, or trim",
+          "example": "Spruce up your house for Spring"
+        }
+      ]
+    },
+    "synonyms": [
+      "tittivate",
+      "spruce",
+      "spiff_up",
+      "smarten_up",
+      "slick_up",
+      "spruce_up"
+    ]
+  }
+}
